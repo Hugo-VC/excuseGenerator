@@ -1,2 +1,2 @@
 # excuseGenerator
-Creación de un generador de excusas que se ejecuta por consola.
+Creación de un generador de excusas aleatorio (version LOTR).
